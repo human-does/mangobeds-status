@@ -1,7 +1,7 @@
 url: $DATABASE_URL
 status: up
 code: 200
-responseTime: 122
-lastUpdated: 2026-12-01T11:25:16.860Z
+responseTime: 112
+lastUpdated: 2026-12-02T17:57:49.259Z
 startTime: 2025-09-25T18:05:53.079Z
 generator: Upptime <https://github.com/upptime/upptime>
