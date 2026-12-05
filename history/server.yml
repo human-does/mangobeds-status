@@ -1,7 +1,7 @@
 url: $SERVER_URL/health-check
 status: up
 code: 200
-responseTime: 266
-lastUpdated: 2026-12-04T11:23:43.040Z
+responseTime: 247
+lastUpdated: 2026-12-05T04:00:42.399Z
 startTime: 2025-09-02T13:28:48.920Z
 generator: Upptime <https://github.com/upptime/upptime>
