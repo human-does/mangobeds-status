@@ -12,9 +12,9 @@
     "uptimeYear": "97.60%",
     "time": 906,
     "timeDay": 371,
-    "timeWeek": 656,
+    "timeWeek": 709,
     "timeMonth": 598,
-    "timeYear": 685,
+    "timeYear": 683,
     "dailyMinutesDown": {
       "2026-01-01": 19,
       "2026-01-06": 51,
@@ -93,7 +93,7 @@
     "uptimeYear": "99.66%",
     "time": 564,
     "timeDay": 383,
-    "timeWeek": 520,
+    "timeWeek": 538,
     "timeMonth": 431,
     "timeYear": 590,
     "dailyMinutesDown": {
@@ -163,9 +163,9 @@
     "uptimeYear": "99.99%",
     "time": 714,
     "timeDay": 223,
-    "timeWeek": 246,
+    "timeWeek": 243,
     "timeMonth": 290,
-    "timeYear": 856,
+    "timeYear": 858,
     "dailyMinutesDown": {
       "2026-05-21": 47
     }
@@ -185,7 +185,7 @@
     "timeDay": 174,
     "timeWeek": 220,
     "timeMonth": 215,
-    "timeYear": 829,
+    "timeYear": 831,
     "dailyMinutesDown": {}
   },
   {
@@ -201,7 +201,7 @@
     "uptimeYear": "99.97%",
     "time": 177,
     "timeDay": 176,
-    "timeWeek": 221,
+    "timeWeek": 223,
     "timeMonth": 213,
     "timeYear": 187,
     "dailyMinutesDown": {
@@ -223,7 +223,7 @@
     "uptimeYear": "99.98%",
     "time": 669,
     "timeDay": 228,
-    "timeWeek": 276,
+    "timeWeek": 279,
     "timeMonth": 307,
     "timeYear": 669,
     "dailyMinutesDown": {
@@ -243,7 +243,7 @@
     "uptimeYear": "99.95%",
     "time": 121,
     "timeDay": 93,
-    "timeWeek": 119,
+    "timeWeek": 120,
     "timeMonth": 121,
     "timeYear": 120,
     "dailyMinutesDown": {
@@ -260,21 +260,22 @@
     "url": "$DOCS_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "docs",
-    "status": "up",
-    "uptime": "99.44%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "99.45%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.28%",
-    "uptimeYear": "99.44%",
+    "uptimeYear": "99.45%",
     "time": 986,
     "timeDay": 469,
-    "timeWeek": 531,
+    "timeWeek": 545,
     "timeMonth": 924,
     "timeYear": 986,
     "dailyMinutesDown": {
       "2026-10-27": 29,
       "2026-11-25": 311,
-      "2026-11-24": 5
+      "2026-11-24": 5,
+      "2026-12-10": 0
     }
   }
 ]
