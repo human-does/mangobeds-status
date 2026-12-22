@@ -260,12 +260,12 @@
     "url": "$DOCS_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "docs",
-    "status": "up",
-    "uptime": "96.08%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.14%",
+    "status": "down",
+    "uptime": "96.10%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "94.13%",
     "uptimeMonth": "92.86%",
-    "uptimeYear": "96.08%",
+    "uptimeYear": "96.10%",
     "time": 884,
     "timeDay": 597,
     "timeWeek": 603,
@@ -281,7 +281,8 @@
       "2026-12-14": 564,
       "2026-12-13": 178,
       "2026-12-16": 219,
-      "2026-12-20": 372
+      "2026-12-20": 372,
+      "2026-12-22": 0
     }
   }
 ]
