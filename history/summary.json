@@ -13,7 +13,7 @@
     "time": 885,
     "timeDay": 280,
     "timeWeek": 414,
-    "timeMonth": 437,
+    "timeMonth": 439,
     "timeYear": 640,
     "dailyMinutesDown": {
       "2026-01-01": 19,
@@ -94,7 +94,7 @@
     "time": 567,
     "timeDay": 345,
     "timeWeek": 389,
-    "timeMonth": 477,
+    "timeMonth": 482,
     "timeYear": 575,
     "dailyMinutesDown": {
       "2026-01-01": 19,
@@ -164,7 +164,7 @@
     "time": 729,
     "timeDay": 360,
     "timeWeek": 276,
-    "timeMonth": 537,
+    "timeMonth": 548,
     "timeYear": 876,
     "dailyMinutesDown": {
       "2026-05-21": 47
@@ -202,7 +202,7 @@
     "time": 178,
     "timeDay": 314,
     "timeWeek": 217,
-    "timeMonth": 214,
+    "timeMonth": 215,
     "timeYear": 191,
     "dailyMinutesDown": {
       "2026-04-24": 23,
@@ -260,17 +260,17 @@
     "url": "$DOCS_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "docs",
-    "status": "down",
-    "uptime": "95.63%",
-    "uptimeDay": "96.94%",
+    "status": "up",
+    "uptime": "95.32%",
+    "uptimeDay": "77.27%",
     "uptimeWeek": "89.97%",
-    "uptimeMonth": "92.04%",
-    "uptimeYear": "95.63%",
-    "time": 875,
-    "timeDay": 0,
-    "timeWeek": 706,
-    "timeMonth": 667,
-    "timeYear": 875,
+    "uptimeMonth": "91.40%",
+    "uptimeYear": "95.32%",
+    "time": 871,
+    "timeDay": 660,
+    "timeWeek": 701,
+    "timeMonth": 670,
+    "timeYear": 871,
     "dailyMinutesDown": {
       "2026-10-27": 29,
       "2026-11-25": 311,
@@ -285,7 +285,7 @@
       "2026-12-22": 398,
       "2026-12-26": 31,
       "2026-12-25": 200,
-      "2026-12-27": 44
+      "2026-12-27": 327
     }
   }
 ]
