@@ -1,7 +1,7 @@
 url: $SERVER_URL/queues/health
 status: up
 code: 200
-responseTime: 443
-lastUpdated: 2027-01-01T11:27:52.321Z
+responseTime: 329
+lastUpdated: 2027-01-02T03:02:11.227Z
 startTime: 2025-09-02T13:28:49.418Z
 generator: Upptime <https://github.com/upptime/upptime>
